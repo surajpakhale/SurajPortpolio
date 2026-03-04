@@ -1,0 +1,73 @@
+/* ===== Section Title ===== */
+.section-title {
+  font-weight: 700;
+  color: #111;
+}
+
+/* ===== About Card ===== */
+.about-card {
+  border-radius: 18px;
+  background: #ffffff;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+/* ===== Strength list ===== */
+.strength-list li {
+  margin-bottom: 6px;
+}
+
+/* ===== EDUCATION CARD ===== */
+.edu-card {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #222;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.edu-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.edu-body {
+  padding: 16px;
+  text-align: center;
+}
+
+.edu-name {
+  font-weight: 600;
+}
+
+.grade {
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+/* ================= DARK MODE ================= */
+
+.dark .section-title {
+  color: #ffffff;
+}
+
+.dark .about-card {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e6e6e6;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .edu-card {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e6e6e6;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .about-card b,
+.dark .edu-name {
+  color: #ffffff;
+}

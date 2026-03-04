@@ -1,0 +1,45 @@
+/* ===== Section ===== */
+.contact-section {
+  background: transparent;
+}
+
+/* ===== Title ===== */
+.section-title {
+  font-weight: 700;
+  color: #111;
+}
+
+/* ===== Card ===== */
+.contact-card {
+  max-width: 600px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ===== DARK MODE ===== */
+.dark .section-title {
+  color: #ffffff;
+}
+
+.dark .contact-card {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e6e6e6;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .form-control {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.dark .form-control::placeholder {
+  color: #cfcfcf;
+}

@@ -1,0 +1,66 @@
+/* ===== Skills Section ===== */
+.skills-section {
+  background: transparent;
+}
+
+/* ===== Section Title ===== */
+.section-title {
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Skill Card ===== */
+.skill-card {
+  padding: 22px 10px;
+  border-radius: 18px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.skill-card:hover {
+  transform: translateY(-6px) scale(1.06);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== Icon ===== */
+.skill-icon {
+  font-size: 34px;
+  margin-bottom: 6px;
+  background: linear-gradient(45deg, #0d6efd, #6f42c1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Name ===== */
+.skill-name {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+/* ================= DARK MODE ================= */
+
+.dark .section-title {
+  color: #ffffff;
+}
+
+.dark .skill-card {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e6e6e6;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+.dark .skill-name {
+  color: #e6e6e6;
+}

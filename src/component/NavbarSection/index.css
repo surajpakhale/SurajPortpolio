@@ -1,0 +1,17 @@
+/* 🌙 DARK NAVBAR */
+body.dark .navbar.glass {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(14px);
+}
+
+/* ☀️ LIGHT NAVBAR */
+body:not(.dark) .navbar.glass {
+  background: rgba(6, 33, 28, 0.861);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* better toggler visibility */
+.navbar-toggler:focus {
+  box-shadow: none;
+}

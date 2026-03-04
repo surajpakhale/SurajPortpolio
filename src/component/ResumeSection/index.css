@@ -1,0 +1,103 @@
+/* ================= BASE ================= */
+
+.resume-section {
+  background: linear-gradient(135deg, #f8f9fa, #eef2ff);
+  transition: all 0.3s ease;
+}
+
+/* 🌙 DARK MODE USING .dark CLASS */
+.dark .resume-section {
+  background: linear-gradient(135deg, #0f172a, #020617);
+}
+
+/* ================= HEADING ================= */
+
+.gradient-text {
+  background: linear-gradient(90deg, #0d6efd, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ================= CARD ================= */
+
+.resume-card {
+  max-width: 720px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  color: #111827;
+}
+
+/* 🌙 DARK CARD */
+.dark .resume-card {
+  background: rgba(30, 41, 59, 0.9);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Hover */
+.resume-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= TEXT ================= */
+
+.highlight-item {
+  font-weight: 600;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* divider */
+.divider {
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+.dark .divider {
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* updated text */
+.updated-text {
+  color: #6b7280;
+}
+
+.dark .updated-text {
+  color: #cbd5e1;
+}
+
+/* ================= BUTTON FIX ================= */
+
+/* view button */
+.btn-view {
+  border: 2px solid #0d6efd;
+  color: #0d6efd;
+  background: transparent;
+}
+
+.btn-view:hover {
+  background: #0d6efd;
+  color: white;
+}
+
+/* GitHub button fix in dark */
+.dark .btn-outline-secondary {
+  color: #e5e7eb;
+  border-color: #6b7280;
+}
+
+.dark .btn-outline-secondary:hover {
+  background: #6b7280;
+  color: white;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 576px) {
+  .highlight-item {
+    font-size: 0.95rem;
+  }
+}

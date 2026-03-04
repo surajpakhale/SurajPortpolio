@@ -1,0 +1,53 @@
+/* HERO THEME SUPPORT */
+.hero-section {
+  transition: all 0.3s ease;
+}
+
+body.dark .hero-section {
+  color: #e6edf3;
+}
+
+body:not(.dark) .hero-section {
+  color: #1f2937;
+}
+
+/* typing color */
+.hero-typing {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+/* value line */
+.hero-value {
+  opacity: 0.9;
+}
+
+/* tech badges */
+.tech-badge {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  padding: 6px 12px;
+  font-weight: 500;
+}
+
+/* social icons */
+.hero-social a {
+  color: inherit;
+  transition: 0.3s;
+}
+
+.hero-social a:hover {
+  transform: translateY(-3px);
+  color: #0d6efd;
+}
+
+/* profile image */
+.hero-img {
+  max-width: 280px;
+  border: 4px solid rgba(255, 255, 255, 0.15);
+}
+
+/* stats */
+.hero-stats h5 {
+  margin-bottom: 0;
+}

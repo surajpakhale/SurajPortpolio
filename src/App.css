@@ -1,0 +1,31 @@
+:root {
+  --primary: #0d6efd;
+  --dark: #0b0f19;
+  --glass: rgba(255, 255, 255, 0.08);
+}
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* glass effect */
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* gradient text */
+.gradient-text {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+-webkit-background-clip: text;
+  color: transparent;
+}
+
+/* dark body */
+body.dark {
+  background: var(--dark);
+  color: white;
+}
