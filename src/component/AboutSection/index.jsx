@@ -1,5 +1,7 @@
 import React from "react";
 import './index.css';
+import school from '../../assets/image/10th.jpeg';
+import collage from '../../assets/image/collage.jpg';
 
 const About = () => {
   return (
@@ -41,7 +43,7 @@ const About = () => {
         <div className="col-md-4">
           <div className="edu-card shadow">
             <img
-              src="src\assets\image\10th.jpeg"
+              src={school}
               alt="10th School"
               className="edu-img"
             />
@@ -58,7 +60,7 @@ const About = () => {
         <div className="col-md-4">
           <div className="edu-card shadow">
             <img
-              src="src\assets\image\10th.jpeg"
+              src={school}
               alt="12th School"
               className="edu-img"
             />
@@ -75,7 +77,7 @@ const About = () => {
         <div className="col-md-4">
           <div className="edu-card shadow">
             <img
-              src="src\assets\image\collage.jpg"
+              src={collage}
               alt="Engineering College"
               className="edu-img"
             />
